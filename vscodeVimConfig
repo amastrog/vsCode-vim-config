@@ -1,0 +1,84 @@
+    "vim.smartRelativeLine": true,
+    "editor.minimap.enabled": false,
+    "vim.gdefault": true,
+    "vim.leader": "<Space>",
+    "vim.insertModeKeyBindingsNonRecursive": [
+        
+        {
+            "before": ["j", "j"],
+            "after": ["<ESC>"]
+        }
+
+    ],
+    "vim.normalModeKeyBindingsNonRecursive": [
+
+       {
+        "before": ["J"],
+        "after": ["5", "j"]
+       },
+       {
+        "before": ["K"],
+        "after": ["5", "k"]
+       }, 
+       {
+        "before": ["<C-h>"],
+        "after": ["<C-w>", "h"]
+       },
+       {
+        "before": ["<C-j>"],
+        "after": ["<C-w>", "j"]
+       },
+       {
+        "before": ["<C-k>"],
+        "after": ["<C-w>", "k"]
+       },
+       {
+        "before": ["<C-l>"],
+        "after": ["<C-w>", "l"]
+       },
+       {
+        "before": ["Leader", "f"],
+        "after": ["^"]
+       },
+       {
+        "before": ["Leader", "e"],
+        "after": ["$"]
+       },
+       {
+        "before": ["<Leader>", "t", "t"],
+        "commands": [":tabnew"]
+       },
+       {
+        "before": ["<Leader>", "t", "n"],
+        "commands": [":tabnext"]
+       },
+       {
+        "before": ["<Leader>", "t", "p"],
+        "commands": [":tabprev"]
+       },
+       {
+        "before": ["<Leader>", "t", "o"],
+        "commands": [":tabo"]
+       },
+       {
+        "before": ["<Leader>", "w"],
+        "commands": [
+            "workbench.action.files.save",
+        ]
+       },
+       {
+        "before": ["<Leader>", "o", "i"],
+        "commands": [
+            "editor.action.organizeImports",
+        ]
+       },
+       {
+        "before": ["<Leader>", "t", "f"],
+        "commands": [
+            "workbench.action.terminal.focus",
+        ]
+       }
+    ],
+    "workbench.colorTheme": "Dracula Theme",
+    "redhat.telemetry.enabled": true,
+}
